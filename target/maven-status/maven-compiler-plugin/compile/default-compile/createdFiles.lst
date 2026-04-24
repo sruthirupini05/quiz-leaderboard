@@ -1,7 +1,0 @@
-com\quiz\model\Event.class
-com\quiz\model\LeaderboardEntry.class
-com\quiz\api\QuizApiClient.class
-com\quiz\model\PollResponse.class
-com\quiz\Main.class
-com\quiz\QuizLeaderboardSystem.class
-com\quiz\model\SubmitResponse.class
