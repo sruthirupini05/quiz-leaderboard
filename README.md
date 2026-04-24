@@ -94,7 +94,7 @@ If the same `(roundId, participant)` pair appears in a later poll, it is **silen
 | 2    | R1 + Bob   = 20    | ✓ Added |
 | 5    | R1 + Alice = 10    | ⚠ Duplicate — ignored |
 
-Final: Alice = 10, Bob = 20 ✅
+Final: Alice = 10, Bob = 20 
 
 ---
 
@@ -146,7 +146,7 @@ Submitting leaderboard...
   Message:          Correct!
 ========================================
 
-✅ SUCCESS! Leaderboard is correct.
+ SUCCESS! Leaderboard is correct.
 ```
 
 ---
